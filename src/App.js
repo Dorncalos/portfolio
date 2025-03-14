@@ -5,6 +5,7 @@ import Contact from './Components/Contact'
 import Character from './Components/Home'
 import Portfolio from './Components/Portfolio'
 import Navigation from './Components/Navigation'
+import About from "./Components/About"
 import { useGlobalContext } from './context'
 import {BrowserRouter as Router,Routes, Route} from 'react-router-dom'
 
@@ -17,9 +18,10 @@ function App(){
 
       <Routes>
         <Route path="/" element={<Home/>} />
-        <Route path="/Report" element={<Contact/>} />
-        <Route path="Admin/" element={<Blog/>} />
-        <Route path="Gallery/" element={<Portfolio/>} />
+        <Route path="/About" element={<About/>} />
+        <Route path="/Portfolio" element={<Portfolio/>} />
+        <Route path="Blog/" element={<Blog/>} />
+        <Route path="Contact/" element={<Contact/>} />
       </Routes>
 
     
