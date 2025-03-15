@@ -2,7 +2,7 @@ import React from 'react'
 import {NavLink, Link} from 'react-router-dom'
 import "../App.css";
 import {IoMdContact} from 'react-icons/io'
-import {FaBlog, FaHome, FaBriefcase} from 'react-icons/fa'
+import {FaBlog, FaHome, FaBriefcase, FaRegNewspaper, FaEnvelope} from 'react-icons/fa'
 import {IoMdStats} from 'react-icons/io'
 import {FcBusinessContact} from 'react-icons/fc'
 
@@ -20,10 +20,10 @@ const Navigation = () => {
         <NavLink to="/Portfolio" className="nav-link"><FaBriefcase className="icon" /></NavLink>
       </div>
       <div className="nav-item">
-        <NavLink to="/Blog" className="nav-link"><FaBlog className="icon" /></NavLink>
+        <NavLink to="/Blog" className="nav-link"><FaRegNewspaper className="icon" /></NavLink>
       </div>
       <div className="nav-item">
-        <NavLink to="/Contact" className="nav-link"><FcBusinessContact className="icon" /></NavLink>
+        <NavLink to="/Contact" className="nav-link"><FaEnvelope className="icon" /></NavLink>
       </div>
     </div>
   

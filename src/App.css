@@ -4,9 +4,6 @@
     color: #0b5ed7 !important;
 }
 
-.home{
-    background-color: black;
-}
 
 .navigate{
     display: flex;
@@ -20,6 +17,7 @@
     height: 50%;
     justify-content: space-evenly;
     align-items: center;
+    z-index: 100;
  
 }
 
@@ -43,10 +41,247 @@
 
 .home{
     display: grid;
-    grid-template-columns: 1fr 1.5fr;
+    grid-template-columns: repeat(2, 1fr);
+    height: 100%;
+}
+
+.home .left-home{
+    position: relative;
+    display: flex;
+    align-items: center;
+
+}
+
+.home .h-shape{
+    height: 100%;
+    width: 65%;
+    background-color: aqua;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    clip-path: polygon(0 0, 46% 0, 79% 100%, 0% 100%);
+}
+
+.home .image{
+    height: 90%;
+    width: 68%;
+    margin-left: 4rem;
+    background-color: black;
 }
 
 .home img{
-    height: 600px;
-    width: 500px;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: all 0.4s ease-in-out;
+}
+
+.home img:hover{
+    filter: grayscale(0);
+}
+
+
+.home .right-home{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 18rem;
+
+}
+
+.home .right-home .name{
+    font-size: 3rem;
+    color: aqua;
+   
+}
+
+.home .right-home p{
+    line-height: 2rem;
+    margin: 1.5rem;
+}
+
+.btn-con{
+    display: flex;
+    align-self: flex-start;
+
+}
+
+.main-btn{
+    position: relative;
+    font-weight: 600;
+    border-radius: 30px;
+    color: inherit;
+    border: 1px solid #8888;
+    display: flex;
+    align-self: flex-start;
+    align-items: center;
+    overflow: hidden;
+}
+
+.main-btn .btn-text{
+    padding: 2rem;
+}
+
+.main-btn .btn-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: 1rem;
+    color: aqua;
+}
+
+
+
+
+
+
+
+.about{
+    width: 80vw;
+}
+
+.about .main-title{
+    text-align: center;
+}
+
+.main-title h2{
+    position: relative;
+    text-transform: uppercase;
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.main-title h2 .me{
+    color: aqua;
+
+}
+
+.main-title h2 .bg-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: -1;
+    font-weight: 800;
+    transform: translate(-50%, -50%);
+    font-size: 6rem;
+    color: #8888;
+}
+
+.about-con{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-top: 3.5rem;
+    padding-bottom: 5rem;
+}
+
+.right-about{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 2rem;
+}
+
+.about-item{
+    border: 1px solid #8888;
+    border-radius: 5px;
+    transition: all 0.4s ease-in-out;
+}
+
+.about-item:hover{
+    cursor: default;
+    transform: translateY(-5px);
+    border: 1px solid rgb(172, 231, 240);
+    box-shadow: 1px 4px 15px rgb(0, 0, 0.32);
+}
+
+.about-item .about-text{
+    padding:1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.count-text{
+    font-size:3rem;
+    font-weight: 700;
+    color: black;
+}
+
+.about-item .work-text{
+    padding-left: 3rem;
+    position: relative;
+    text-transform: uppercase;
+    font-size:1.2rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+::before{
+    content: ''; 
+    position: absolute;
+    left: 0;
+    top: 15px;
+    width: 2rem;
+    height: 2px;
+    background-color: #8888;
+
+}
+
+
+
+
+.stats{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 2rem;
+}
+
+.stat{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    align-items: end;
+}
+
+.skill .title{
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+
+
+
+.timeline-con{
+    margin-top: 8rem;
+}
+
+.main-timeline{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 2rem;
+}
+
+.timeline{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.timeline .content .duration{
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.timeline .content .title{
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.timeline .content .institution{
+    font-weight: normal;
+}
+
+.timeline .content .text{
+    margin: 0;
+    font-size: 0.8rem;
 }
