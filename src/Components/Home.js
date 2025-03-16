@@ -13,7 +13,7 @@ const Home = () => {
       </div>
       <div className="right-home">
         <h1 >
-          Hi I am <span className="name">Don Carlos H</span>
+          Hi I am <span className="name">Don Carlos O. </span>
           a Web Developer
         </h1>
         <p>
