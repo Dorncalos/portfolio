@@ -13,8 +13,8 @@ const Home = () => {
       </div>
       <div className="right-home">
         <h1 >
-          Hi I am <span className="name">Don Carlos O. </span>
-          a Web Developer
+          Hi I am <span className="name">Don O. Carlos. </span>
+          A Web Developer
         </h1>
         <p>
           I am a web District having 10 churches.
@@ -22,7 +22,7 @@ const Home = () => {
           All District churches are within Central Sakwa Ward, Awendo
         </p>
         <div className="btn-con">
-          <a href="#" className="main-btn">
+          <a className="main-btn">
             <span ClassName="btn-text">Download CV</span>
             <span className="btn-icon"><FaDownload /></span>
           </a>

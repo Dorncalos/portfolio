@@ -7,7 +7,7 @@ const Contact = () => {
   return (
     <div className="container-fluid contacts-con">
       <div className="main-title">
-        <h2>CONTACT<span className="me">ME</span><span className="bg-text">MY CONTACTS</span></h2>
+        <h2>CONTACT<span className="me"> ME</span></h2>
       </div>
       <div className="my-contacts">
         <div className="left-contacts">
@@ -78,7 +78,7 @@ const Contact = () => {
         </div>
       </div>
     </div>
-  )
+  ) 
 }
 
 export default Contact

@@ -5,7 +5,7 @@ const Blog = () => {
   return (
     <div className="container-fluid blogs">
       <div className="main-title">
-        <h2>MY<span className="me">BLOGS</span><span className="bg-text">MY BLOGS</span></h2>
+        <h2>MY<span className="me"> BLOGS</span></h2>
       </div>
       <div className="blogs-con">
         <div className="blog">

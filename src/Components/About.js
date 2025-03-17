@@ -5,7 +5,7 @@ const About = () => {
   return (
     <div className="container-fluid about">
       <div className="main-title">
-        <h2>About <span className="me">Me</span><span className="bg-text">My Stats</span></h2>
+        <h2>About <span className="me">Me</span></h2>
       </div>
       <div className="about-con">
         <div className="left-about"> 
@@ -31,26 +31,26 @@ const About = () => {
         <div className="right-about">
           <div className="about-item">
             <div className="about-text">
-              <p className="count">500+</p>
-              <p className="work">Projects<br/>Completed</p>
+              <p className="count">450+</p>
+              <p className="work">PROJECTS<br/>COMPLETED</p>
             </div>
           </div>
           <div className="about-item">
             <div className="about-text">
-              <p className="count">500+</p>
-              <p className="work">Projects<br/>Completed</p>
+              <p className="count">6+</p>
+              <p className="work">YEARS OF<br/>EXPERIENCE</p>
             </div>
           </div>
           <div className="about-item">
             <div className="about-text">
-              <p className="count">500+</p>
-              <p className="work">Projects<br/>Completed</p>
+              <p className="count">200+</p>
+              <p className="work">HAPPY<br/>CLIENTS</p>
             </div>
           </div>
           <div className="about-item">
             <div className="about-text">
-              <p className="count">500+</p>
-              <p className="work">Projects<br/>Completed</p>
+              <p className="count">350+</p>
+              <p className="work">CUSTOMER<br/>REVIEWS</p>
             </div>
           </div>
         </div>
@@ -60,7 +60,7 @@ const About = () => {
 
 
       <div className="skills-con">
-        <p>My Skills</p>
+        <p>MY SKILLS</p>
         <div className="stats">
           <div className="stat">
             <div className="skill">
@@ -74,7 +74,7 @@ const About = () => {
               aria-valuemin="0"
               aria-valuemax="100"
               >
-              <div className="progress-bar bg-success" style={{width:'95%'}}></div>
+              <div className="progress-bar" style={{width:'95%'}}></div>
             </div>
                
           </div>
@@ -90,7 +90,7 @@ const About = () => {
               aria-valuemin="0"
               aria-valuemax="100"
               >
-              <div className="progress-bar bg-success" style={{width:'90%'}}></div>
+              <div className="progress-bar" style={{width:'90%'}}></div>
             </div>
                
           </div>
@@ -106,7 +106,7 @@ const About = () => {
               aria-valuemin="0"
               aria-valuemax="100"
               >
-              <div className="progress-bar bg-success" style={{width:'86%'}}></div>
+              <div className="progress-bar" style={{width:'86%'}}></div>
             </div>
                
           </div>
@@ -122,7 +122,7 @@ const About = () => {
               aria-valuemin="0"
               aria-valuemax="100"
               >
-              <div className="progress-bar bg-success" style={{width:'87%'}}></div>
+              <div className="progress-bar" style={{width:'87%'}}></div>
             </div>
                
           </div>
@@ -138,7 +138,7 @@ const About = () => {
               aria-valuemin="0"
               aria-valuemax="100"
               >
-              <div className="progress-bar bg-success" style={{width:'81%'}}></div>
+              <div className="progress-bar" style={{width:'81%'}}></div>
             </div>
                
           </div>
@@ -154,7 +154,7 @@ const About = () => {
               aria-valuemin="0"
               aria-valuemax="100"
               >
-              <div className="progress-bar bg-success" style={{width:'85%'}}></div>
+              <div className="progress-bar" style={{width:'85%'}}></div>
             </div>
                
           </div>
@@ -165,7 +165,7 @@ const About = () => {
 
 
       <div className="timeline-con">
-        <h2 className="timeline-title">My Timeline</h2>
+        <h2 className="timeline-title">MY TIMELINE</h2>
         <div className="main-timeline">
           <div className="timeline">
             <div className="icon">
