@@ -1,5 +1,7 @@
 import React from 'react'
 import man from '../Images/man.jpeg'
+import { NavLink } from 'react-router-dom'
+import { FaDownload } from 'react-icons/fa'
 
 const Blog = () => {
   return (
@@ -81,6 +83,12 @@ const Blog = () => {
           </div>
         </div>
       </div>
+      <div className="btn-con">
+              <a href="#" className="main-btn">
+                <span ClassName="btn-text"><NavLink to="/Contact" className="nav-link">Contact Me</NavLink></span>
+                <span className="btn-icon"><FaDownload /></span>
+              </a>
+            </div>
     </div>
   )
 }

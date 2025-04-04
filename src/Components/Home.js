@@ -1,6 +1,8 @@
 import React from 'react'
 import picture from '../Images/Don.jpg'
 import {FaDownload} from 'react-icons/fa'
+import Courses from './Courses'
+import {NavLink} from 'react-router-dom'
 
 const Home = () => {
   return (
@@ -23,13 +25,18 @@ const Home = () => {
         </p>
         <div className="btn-con">
           <a className="main-btn">
-            <span ClassName="btn-text">Download CV</span>
+            <span ClassName="btn-text"><NavLink to="/Contact" className="nav-link">Contact Me</NavLink></span>
             <span className="btn-icon"><FaDownload /></span>
           </a>
         </div>
       </div>
+
+      
+
+      <Courses />
       
     </div>
+    
   )
 }
 

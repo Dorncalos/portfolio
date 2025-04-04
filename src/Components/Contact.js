@@ -2,8 +2,16 @@ import React from 'react'
 import {FaLocationDot, FaXTwitter} from 'react-icons/fa6'
 import {FaUserGraduate, FaPhoneAlt, FaSignLanguage, FaFacebookF, FaGithub, FaYoutube} from 'react-icons/fa'
 import {MdEmail} from 'react-icons/md'
+import { useGlobalContext } from '../context'
 
 const Contact = () => {
+  const {sendEmail, formRef, person, mail, subject, message, setMessage, setPerson, setMail, setSubject} = useGlobalContext()
+
+
+
+ 
+
+
   return (
     <div className="container-fluid contacts-con">
       <div className="main-title">
@@ -66,16 +74,46 @@ const Contact = () => {
             <div className="youtube"><FaYoutube /></div>
           </div>
         </div>
-        <div className="right-contacts">
+        <form ref={formRef} className="right-contacts" onSubmit={sendEmail}>
           <div className="sender">
-            <input type="text" placeholder='YOUR NAME'/>
-            <input type="email" placeholder='YOUR EMAIL'/>
+            <input type="text" 
+              htmlFor='name'
+              name='name'
+              placeholder='Your Name' 
+              required
+              value={person}
+              onChange={(e) => setPerson(e.target.value)}
+            />
+            <input type="email"
+              htmlFor='email'
+              name='email' 
+              placeholder='Your Email' 
+              required
+              value={mail}
+              onChange={(e) => setMail(e.target.value)}
+            />
           </div>
           <div className="message">
-            <input type="text" placeholder='SUBJECT' className="subject"/>
-            <textarea name="" id="" placeholder='ENTER MESSAGE'></textarea>
+            <input type="text"
+              htmlFor='subject'
+              name='subject' 
+              placeholder='Subject' 
+              className="subject"
+              value={subject}
+              onChange={(e) => setSubject(e.target.value)}
+              />
+            <textarea 
+              htmlFor='message'
+              name='message'
+              placeholder='Enter Message'
+              required
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
+              >
+             </textarea>
           </div>
-        </div>
+          <button type="submit">Send Message</button>
+        </form>
       </div>
     </div>
   ) 

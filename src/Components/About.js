@@ -1,5 +1,6 @@
 import React from 'react'
 import {FaDownload, FaBriefcase} from 'react-icons/fa'
+import { NavLink } from 'react-router-dom'
 
 const About = () => {
   return (
@@ -23,7 +24,7 @@ const About = () => {
           </p> 
            <div className="btn-con">
               <a href="#" className="main-btn">
-                <span ClassName="btn-text">Download CV</span>
+                <span ClassName="btn-text"><NavLink to="/Contact" className="nav-link">Contact Me</NavLink></span>
                 <span className="btn-icon"><FaDownload /></span>
               </a>
             </div>

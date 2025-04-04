@@ -2,9 +2,7 @@ import React from 'react'
 import {NavLink, Link} from 'react-router-dom'
 import "../App.css";
 import {IoMdContact} from 'react-icons/io'
-import {FaBlog, FaHome, FaBriefcase, FaRegNewspaper, FaEnvelope} from 'react-icons/fa'
-import {IoMdStats} from 'react-icons/io'
-import {FcBusinessContact} from 'react-icons/fc'
+import {FaHome, FaBriefcase, FaRegNewspaper, FaEnvelope} from 'react-icons/fa'
 
 const Navigation = () => {
   return (
