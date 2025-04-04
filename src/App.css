@@ -571,3 +571,26 @@ body{
     border: none;
     border-color: var(--grey-900);
 }
+
+
+
+
+
+
+
+
+
+
+
+
+.register{
+    position: absolute;
+    top: 2rem;
+    right: 6rem;
+}
+
+.inquiry{
+    position: absolute;
+    top: 2rem;
+    right: 15rem;
+}

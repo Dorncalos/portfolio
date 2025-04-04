@@ -6,7 +6,7 @@ const Courses = () => {
 
 
 
-<button type="button" className="btn btn-warning" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+<button type="button" className="btn btn-warning register" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
   Register Now
 </button>
 

@@ -2,6 +2,7 @@ import React from 'react'
 import man from '../Images/man.jpeg'
 import { NavLink } from 'react-router-dom'
 import { FaDownload } from 'react-icons/fa'
+import Inquiry from './Inquiry'
 
 const Blog = () => {
   return (
@@ -89,6 +90,8 @@ const Blog = () => {
                 <span className="btn-icon"><FaDownload /></span>
               </a>
             </div>
+
+            <Inquiry />
     </div>
   )
 }
