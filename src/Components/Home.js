@@ -8,7 +8,12 @@ import Inquiry from './Inquiry'
 const Home = () => {
   return (
     <div className="home">
-      mzxn vuhsdvuduhvhi
+      <div className="left-home">
+         <h2>The Javada Web Development Company</h2>
+      </div>
+      <div className="right-home">
+        <p>Be part of the development process.</p>
+      </div>
 
       
       
