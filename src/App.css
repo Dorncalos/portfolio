@@ -86,16 +86,68 @@ body{
 
 
 .home{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
     height: 100vh;
     width: 100vw;
+    position: relative;
+}
+
+.home .heading{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     background-image: url(./Images/county.jpeg);
     background-size: cover;
     background-position: center;
-    position: relative;
-    background-image: ;
+    height: 400px;
 }
+
+.home .left-home{
+    position: relative;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.home .welcome{
+    background-color: var(--white);
+    color: black;
+    width: 350px;
+    height: 300px;
+    padding: 1rem;
+    border: 4px #00000088;
+}
+
+.home .cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 2rem;
+}
+
+.home .welcome p h2{
+    margin: 0;
+    text-align: start;
+}
+
+.home .welcome button{
+    width: 100%;
+    text-align: center;
+    border: none;
+    background-color: black;
+    color: var(--white);
+}
+
+.home .right-home{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 18rem;
+
+}
+
+
+
+
 
 .btn-con{
     display: flex;
@@ -544,3 +596,5 @@ body{
     top: 2rem;
     right: 15rem;
 }
+
+

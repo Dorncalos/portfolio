@@ -24,27 +24,27 @@ const Courses = () => {
 
 
         
-      <div className="mb-4">
-        <label for="exampleFormControlInput1" className="form-label text-dark">First Name</label>
-        <input type="text" className="form-control text-secondary" id="exampleFormControlInput1" required/>
-      </div>
-      <div className="mb-4">
-        <label for="exampleFormControlTextarea1" className="form-label text-dark">Last Name</label>
-        <input type="text" className="form-control text-secondary" id="exampleFormControlTextarea1" rows="3" required/>
-      </div>
-      <div className="mb-4">
-        <label for="exampleFormControlTextarea1" className="form-label text-dark">Date Of Birth</label>
-        <input type="date" className="form-control text-secondary" id="exampleFormControlTextarea1" rows="3" required/>
-      </div>
-      <div className="mb-4">
-        <label for="exampleFormControlTextarea1" className="form-label text-dark">Email Address</label>
-        <input  type="email" className="form-control text-secondary" id="exampleFormControlTextarea1" rows="3"  placeholder="name@example.com" required/>
-      </div>
-      <div className="mb-4">
-        <label for="exampleFormControlTextarea1" className="form-label text-dark">Phone Number</label>
-        <input type="number" className="form-control text-secondary" id="exampleFormControlTextarea1" rows="3" placeholder="+254 700 000 000" required/>
-      </div>
-      
+        <div className="mb-4">
+            <label for="exampleFormControlInput1" className="form-label text-dark">First Name</label>
+            <input type="text" className="form-control text-secondary" id="exampleFormControlInput1" required/>
+        </div>
+        <div className="mb-4">
+            <label for="exampleFormControlTextarea1" className="form-label text-dark">Last Name</label>
+            <input type="text" className="form-control text-secondary" id="exampleFormControlTextarea1" rows="3" required/>
+        </div>
+        <div className="mb-4">
+            <label for="exampleFormControlTextarea1" className="form-label text-dark">Email Address</label>
+            <input  type="email" className="form-control text-secondary" id="exampleFormControlTextarea1" rows="3"  placeholder="name@example.com" required/>
+        </div>
+        <div className="mb-3">
+            <label for="exampleFormControlTextarea1" className="form-label text-dark">About</label>
+            <input className="form-control text-secondary" id="exampleFormControlTextarea1" rows="3" placeholder="What is your website about" required></input>
+        </div>
+        <div className="mb-3">
+            <label for="exampleFormControlTextarea1" className="form-label text-dark">Website description</label>
+            <textarea className="form-control text-secondary" id="exampleFormControlTextarea1" rows="3" placeholder="Describe your website" required></textarea>
+        </div>
+
 
 
 
@@ -77,7 +77,7 @@ const Courses = () => {
 
 
       <div className="mb-3">
-        <label for="exampleFormControlTextarea1" className="form-label">Any additional information (Optional)</label>
+        <label for="exampleFormControlTextarea1" className="form-label text-dark">Any additional information (Optional)</label>
         <textarea className="form-control text-secondary" id="exampleFormControlTextarea1" rows="3"></textarea>
       </div>
 
@@ -85,7 +85,7 @@ const Courses = () => {
 
       <div className="form-check mt-2">
         <input className="form-check-input" type="checkbox" value="" id="flexCheckDefault"/>
-        <label className="form-check-label" for="flexCheckDefault">
+        <label className="form-check-label text-dark" for="flexCheckDefault">
           The above details are valid
         </label>
       </div>
@@ -93,7 +93,7 @@ const Courses = () => {
 
 
 
-      <p className="mt-5 ">Please read the following terms and conditions</p>
+      <p className="mt-5 text-dark">Please read the following terms and conditions</p>
       <div className="accordion accordion-flush" id="accordionFlushExample">
         <div className="accordion-item">
           <h2 className="accordion-header">
@@ -123,18 +123,21 @@ const Courses = () => {
           </h2>
           <div id="flush-collapseThree" className="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
             <div className="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> className. This is the third item's accordion body. Nothing more exciting happening here in terms of content, but just filling up the space to make it look, at least at first glance, a bit more representative of how this would look in a real-world application.</div>
+
+              <div className="form-check mt-2 text-dark" >
+                <input className="form-check-input" type="checkbox" value="" id="flexCheckDefault"/>
+                <label className="form-check-label" for="flexCheckDefault">
+                  I agree with the Terms and Conditions
+                </label>
+              </div>
+
           </div>
         </div>
       </div>
 
 
 
-      <div className="form-check mt-2" >
-        <input className="form-check-input" type="checkbox" value="" id="flexCheckDefault"/>
-        <label className="form-check-label" for="flexCheckDefault">
-          I have read the Terms and Conditions
-        </label>
-      </div>
+      
 
 
 
